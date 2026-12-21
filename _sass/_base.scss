@@ -2375,11 +2375,13 @@ h4 {
 
 /* ─── Episode cards ────────────────────────────────────────────────────
  * Three per row on a laptop, two on a tablet, one on a phone. The column
- * count follows available width via auto-fit rather than fixed
- * breakpoints, so it also adapts when the window is resized. */
+ * count follows available width via auto-fill rather than fixed
+ * breakpoints, so it also adapts when the window is resized. auto-fill (not
+ * auto-fit) keeps the empty columns, so a chapter with one or two episodes
+ * gets cards the same width as everywhere else instead of stretched ones. */
 .phd101-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 0.9rem;
   margin-top: 1rem;
 }

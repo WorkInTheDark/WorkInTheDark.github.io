@@ -3,35 +3,43 @@
 # you want a title/description to appear next to "Chapter N".
 # Both `title` and `description` are optional — omit either or both.
 #
+# Episode URLs carry the numbers (/phd101/<chapter>.<episode>/), so a
+# renumbering also changes every URL after the insertion point. Chapters sort
+# by key as text, which holds while there are ten chapters or fewer (0–9).
+#
 # TODO (after the series is finalized): convert the prose cross-references in
-# the episodes ("in the previous post", "Ch. 0 Ep. 4 (title)", ...) into real
+# the episodes ("in the previous post", "Ch. 1 Ep. 4 (title)", ...) into real
 # internal hyperlinks. Deferred on purpose, because chapter/episode numbering
 # is still shifting and links would go stale with every reordering.
 
 "0":
+  title: Finding the Right Lab
+  description: What matters when choosing where to apply, and how to prepare so that the advisor you hope to work with can recognize the fit.
+
+"1":
   title: Foundations
   description: Why research is fundamentally different from coursework, and how the rewarding mechanisms diverge.
 
-"1":
+"2":
   title: The Mental Models That Matter Most
   description: The standards, persistence, and sense of direction that shape a research career, and why they are worth settling early.
 
-"2":
+"3":
   title: Day-to-Day Research Skills
   description: Practical, repeatable techniques for the research craft, starting with how to survey the literature.
 
-"3":
+"4":
   title: The Architecture of a Research Project
   description: How to build a coherent motivation, formulate a research question, and design a study that holds up under scrutiny.
 
-"4":
+"5":
   title: Your Wellbeing Is Your Research
   description: Why taking care of yourself is not separate from doing good work, and how to sustain yourself through the long stretches of a PhD.
 
-# "5":
+# "6":
 #   title: Academic Networking
 #   description: ...
 
-# "6":
+# "7":
 #   title: Beyond the PhD
 #   description: ...
