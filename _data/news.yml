@@ -1,6 +1,18 @@
 # News items, newest first. To add an item, paste a new entry at the top.
 # To delete, just remove its block. `content` supports markdown links and inline HTML.
 
+- date: 2026-12-01
+  content: >
+    **Six** papers were accepted to **CHI 2027**!
+
+- date: 2026-08-01
+  content: >
+    Our paper [Humans' ALMANAC: A Human Collaboration Dataset for Agent Collaboration](https://arxiv.org/abs/2606.06388) was accepted to **EMNLP 2026 Findings**!
+
+- date: 2026-04-01
+  content: >
+    **Three** papers were accepted to **ACL 2026**!
+
 - date: 2026-03-01
   content: >
     **Five** papers (two first-authored) and one workshop were accepted to **CHI 2026**!
@@ -8,6 +20,10 @@
 - date: 2026-02-01
   content: >
     **Two** papers (one first-authored) were accepted to **CSCW 2026**!
+
+- date: 2026-01-01
+  content: >
+    I received an **NIH R01** grant as Multi-PI, with Prof. Yanjun Gao at the University of Colorado, to build bilingual AI that helps caregivers understand older patients' clinical course in critical care.
 
 - date: 2025-11-01
   content: >

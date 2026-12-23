@@ -21,6 +21,17 @@ topics:
   - { key: others, label: Others }
 
 papers:
+  - title: "Carrying Thoughts Forward: Exploring Shareable and Continuable Human–LLM Conversation Trajectories For Team Deliberation"
+    authors: "Jiaju Chen, Jingfei Huang, Chaoran Chen, Yuewen Gao, Yun Wang, April Yi Wang, Toby Jia-Jun Li, Jian Zhao, Dakuo Wang, Bingsheng Yao"
+    venue: "CHI 2027"
+    domains: [hci]
+    topics: [collaboration]
+  - title: "DECO: Extending Cherished Physical Objects into AI Companion Agents through Dual Embodiment"
+    authors: "Zhihan Jiang, Mengyuan Millie Wu, Ruishi Zou, Shiyu Xu, Xun Qian, Emma Macmanus, Steven Liao, Ping Zhang, Bingsheng Yao, et al."
+    venue: "CHI 2027"
+    domains: [hci]
+    topics: [everyday]
+    url: https://arxiv.org/abs/2605.03882
   - title: "RECOVER: Designing a Large Language Model-based Remote Patient Monitoring System for Postoperative Gastrointestinal Cancer Care"
     authors: "Ziqi Yang, Yuxuan Lu, Jennifer Bagdasarian, Vedant Das Swain, Ritu Agarwal, Collin Campbell, Waddah Al-Refaie, Jehan El-Bayoumi, G. Gao, Dakuo Wang, Bingsheng Yao, Nawar Shara"
     venue: "CSCW 2026"
@@ -114,20 +125,16 @@ papers:
     domains: [hci]
     topics: [others]
   - title: "Humans' ALMANAC: A Human Collaboration Dataset of Action-Level Mental Model Annotations for Agent Collaboration"
-    authors: "Jiaju Chen, Yuxuan Lu, Jiayi Su, Chaoran Chen, Songlin Xiao, Zheng Zhang, Yun Wang, Yunyao Li, …, Bingsheng Yao, et al."
-    venue: "Preprint 2026"
+    authors: "Jiaju Chen, Yuxuan Lu, Jiayi Su, Chaoran Chen, Songlin Xiao, Zheng Zhang, Yun Wang, Yunyao Li, Jian Zhao, Tongshuang Wu, Toby Jia-Jun Li, Dakuo Wang, Bingsheng Yao"
+    venue: "EMNLP Findings 2026"
     domains: [hci, nlp]
     topics: [collaboration]
+    url: https://arxiv.org/abs/2606.06388
   - title: "CollabSim: A CSCW-Grounded Methodology for Investigating Collaborative Competence of LLM Agents through Controlled Multi-Agent Experiments"
     authors: "Jiaju Chen, Bo Sun, Yuxuan Lu, Yun Wang, Dakuo Wang, Bingsheng Yao"
     venue: "Preprint 2026"
     domains: [hci, nlp]
     topics: [collaboration, agents]
-  - title: "Deco: Extending Personal Physical Objects into Pervasive AI Companion through a Dual-Embodiment Framework"
-    authors: "Zhihan Jiang, Mengyuan Millie Wu, Ruishi Zou, Shiyu Xu, Xun Qian, Emma Macmanus, Steven Liao, Ping Zhang, …, Bingsheng Yao, et al."
-    venue: "Preprint 2026"
-    domains: [hci]
-    topics: [everyday]
   - title: "Secret Use of Large Language Model (LLM)"
     authors: "Zhiping Zhang, Chenxinran Shen, Bingsheng Yao, Dakuo Wang, Tianshi Li"
     venue: "CSCW 2025"
