@@ -1,0 +1,14 @@
+{
+  "name": "guard-the-secret",
+  "private": true,
+  "type": "module",
+  "description": "Local prototype of the Guard the Secret game: talk AI agents into things they shouldn't do.",
+  "scripts": {
+    "start": "node server.mjs",
+    "mock": "GUARD_MOCK=1 node server.mjs",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

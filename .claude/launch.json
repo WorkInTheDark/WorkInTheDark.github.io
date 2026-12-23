@@ -8,6 +8,18 @@
       "port": 8766
     },
     {
+      "name": "guard-mock",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "tools/guard", "run", "mock"],
+      "port": 8792
+    },
+    {
+      "name": "guard",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "tools/guard", "start"],
+      "port": 8792
+    },
+    {
       "name": "phd-sim-board",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["--prefix", "tools/phd-sim/leaderboard", "run", "dev"],
