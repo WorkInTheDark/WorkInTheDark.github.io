@@ -1,1 +1,5 @@
 node_modules/
+# Keys and local secrets never go in the repo (local dev reads ANTHROPIC_API_KEY or an `ant auth login` sign-in)
+.env
+.env.*
+.dev.vars
